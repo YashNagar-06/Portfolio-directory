@@ -1,0 +1,6 @@
+{
+  "name": "CSIT Cyber Security Portfolio Directory",
+  "description": "Official student portfolio directory for the Department of Cyber Security (CSIT), Batch 2024–2028 at Acropolis Institute of Technology and Research, Indore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

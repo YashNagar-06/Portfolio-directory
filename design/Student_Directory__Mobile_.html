@@ -1,0 +1,400 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSIT Cyber Security Portfolio Directory — Student Directory (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3277121f51602bb4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#00687A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#06B6D4',
+        'on-primary-container': '#00424F',
+        'secondary': '#386570',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#BCEAF7',
+        'on-secondary-container': '#3F6B76',
+        'tertiary': '#8C5000',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFE2C6',
+        'on-tertiary-container': '#4B2800',
+        'accent-emerald': '#047857',
+        'accent-emerald-container': '#D1FAE5',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'background': '#FAF8FF',
+        'on-background': '#151B2B',
+        'surface': '#FAF8FF',
+        'surface-lowest': '#FFFFFF',
+        'surface-low': '#F2F3FF',
+        'surface-container': '#EAEDFF',
+        'surface-high': '#E2E7FD',
+        'surface-highest': '#DDE2F8',
+        'on-surface': '#151B2B',
+        'on-surface-variant': '#3D494C',
+        'outline': '#657175',
+        'outline-variant': '#BCC9CD',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .cyber-grid {
+      background-image:
+        linear-gradient(to right, rgba(61, 73, 76, 0.22) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(61, 73, 76, 0.22) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col cyber-grid">
+
+    <!-- Mobile Header Shell -->
+    <header class="sticky top-0 z-30 bg-surface-lowest border-b border-outline-variant">
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-gutter-sm min-w-0">
+          <div class="bg-surface-lowest rounded p-1 shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQCpS4K2G2_D9Uc5PAYLbcZwocuMmq9cgh4_3bmKsOzLFEC9GA3SsXG78miJqcbZuQxVuPNpBmVRw7v-ASG8XlhrAnKB-8k34jv30EktANkBqkIQmVKauIwlSGip31n3AGXUZy9ysnCDBQJYnDaaoIPsFn0qLocafV_9OCGXuWPc5G7uO2saT9EQVC_BCkl937KtkwPzy0xdMi9Ii592UflbBjavgB6oZzcPsIjnVMI1XAo1bp9gayRV8" alt="CSIT Department Logo" class="h-7 w-auto object-contain" data-stitch-original-src="3bb2a0780bf722ef===../../uploads/image-e21ed7.png">
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-on-surface leading-tight" data-design-text-token="title-md">CSIT Portfolio Directory</span>
+            <span class="font-mono text-mono-sm text-primary" data-design-text-token="mono-sm">Batch 2024–2028</span>
+          </div>
+        </a>
+        <a href="../home-mobile/HomeMobile.html" class="px-gutter-sm py-gutter-xs rounded bg-surface-container text-on-surface-variant border border-outline-variant font-label text-label-md shrink-0">
+          <span data-design-text-token="label-md">Home</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 px-gutter-md py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Directory Heading + Counters -->
+      <section class="flex flex-col gap-gutter-md border-b border-outline-variant pb-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Student Directory
+          </h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Department of Cyber Security (CSIT) · Batch 2024–2028
+          </p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="bg-surface-container border border-outline-variant rounded px-gutter-sm py-gutter-sm flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-body-lg text-primary shrink-0" aria-hidden="true">person_search</span>
+            <span id="counter-shown" class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">8 Shown</span>
+          </div>
+          <div class="bg-surface-container border border-outline-variant rounded px-gutter-sm py-gutter-sm flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-body-lg text-primary shrink-0" aria-hidden="true">folder_open</span>
+            <span id="counter-portfolios" class="font-mono text-mono-sm text-primary tabular-nums" data-design-text-token="mono-sm">6 Portfolios</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Search + Filter Chips -->
+      <section aria-label="Search and filter students" class="flex flex-col gap-gutter-sm">
+        <form id="directory-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full bg-surface-container border border-outline-variant focus-within:border-primary rounded px-gutter-md py-gutter-sm gap-gutter-sm">
+          <span class="material-symbols-outlined text-on-surface-variant text-title-md shrink-0" aria-hidden="true">search</span>
+          <input id="student-search-input" type="search" aria-label="Search students by name" placeholder="Search by student name..." class="w-full bg-transparent border-0 p-0 text-on-surface placeholder-outline font-body text-body-md focus:ring-0 focus:outline-none">
+        </form>
+
+        <div role="group" aria-label="Filter by group" class="flex items-center gap-gutter-sm">
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" type="button" aria-pressed="true" class="filter-chip inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary border border-primary font-label text-label-md">
+            <span data-design-text-token="label-md">All</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="boys" type="button" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant border border-outline-variant font-label text-label-md">
+            <span data-design-text-token="label-md">Boys</span>
+          </button>
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="girls" type="button" aria-pressed="false" class="filter-chip inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant border border-outline-variant font-label text-label-md">
+            <span data-design-text-token="label-md">Girls</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 1-Column Mobile Card Grid -->
+      <section aria-label="Student cards">
+        <div id="student-grid" class="grid grid-cols-1 gap-gutter-md">
+
+          <!-- 1 -->
+          <article data-name="Aarav Kulkarni" data-group="boys" data-portfolio="true" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="student-card bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md hover:-translate-y-0.5 hover:shadow-md">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-secondary-container text-primary border border-outline-variant flex items-center justify-center shrink-0">
+                <span class="font-headline text-title-md" data-design-text-token="title-md">AK</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Aarav Kulkarni</h2>
+                <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0827CI241001</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <a href="#github-aarav" aria-label="Aarav Kulkarni GitHub" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+                </a>
+                <a href="#linkedin-aarav" aria-label="Aarav Kulkarni LinkedIn" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+              </div>
+            </header>
+            <footer>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">View Portfolio</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 2 -->
+          <article data-name="Ananya Sharma" data-group="girls" data-portfolio="true" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="student-card bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md hover:-translate-y-0.5 hover:shadow-md">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-accent-emerald-container text-accent-emerald border border-outline-variant flex items-center justify-center shrink-0">
+                <span class="font-headline text-title-md" data-design-text-token="title-md">AS</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ananya Sharma</h2>
+                <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0827CI241008</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <a href="#github-ananya" aria-label="Ananya Sharma GitHub" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+                </a>
+                <a href="#linkedin-ananya" aria-label="Ananya Sharma LinkedIn" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+              </div>
+            </header>
+            <footer>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">View Portfolio</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 3 (Disabled State: Portfolio not updated yet) -->
+          <article data-name="Ishita Joshi" data-group="girls" data-portfolio="false" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="student-card bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-surface-high text-on-surface-variant border border-outline-variant flex items-center justify-center shrink-0">
+                <span class="font-headline text-title-md" data-design-text-token="title-md">IJ</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ishita Joshi</h2>
+                <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0827CI241022</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <a href="#github-ishita" aria-label="Ishita Joshi GitHub" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+                </a>
+                <a href="#linkedin-ishita" aria-label="Ishita Joshi LinkedIn" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+              </div>
+            </header>
+            <footer>
+              <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-surface-high text-on-surface-variant border border-outline-variant font-label text-label-lg cursor-not-allowed">
+                <span data-design-text-token="label-lg">Portfolio not updated yet</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- 4 -->
+          <article data-name="Kabir Mehta" data-group="boys" data-portfolio="true" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="student-card bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-md hover:-translate-y-0.5 hover:shadow-md">
+            <header class="flex items-center gap-gutter-md">
+              <div class="w-11 h-11 rounded bg-tertiary-container text-on-tertiary-container border border-outline-variant flex items-center justify-center shrink-0">
+                <span class="font-headline text-title-md" data-design-text-token="title-md">KM</span>
+              </div>
+              <div class="min-w-0 flex-1">
+                <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kabir Mehta</h2>
+                <p class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0827CI241029</p>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <a href="#github-kabir" aria-label="Kabir Mehta GitHub" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path></svg>
+                </a>
+                <a href="#linkedin-kabir" aria-label="Kabir Mehta LinkedIn" class="inline-flex items-center justify-center w-8 h-8 rounded bg-surface-high text-on-surface-variant border border-outline-variant">
+                  <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </a>
+              </div>
+            </header>
+            <footer>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded bg-primary text-on-primary font-label text-label-lg">
+                <span data-design-text-token="label-lg">View Portfolio</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+
+        <!-- Empty State -->
+        <div id="empty-state" hidden class="bg-surface-container border border-outline-variant rounded-md p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg text-outline" aria-hidden="true">person_off</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">No students found</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              No student profiles match your current search or filter.
+            </p>
+          </div>
+          <button id="reset-filters-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded bg-surface-high text-primary border border-outline-variant font-label text-label-lg">
+            <span data-design-text-token="label-lg">Reset Filters</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-lowest border-t border-outline-variant px-gutter-md py-gutter-lg text-center">
+      <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+        Made with ❤️ for CSIT Students
+      </p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('student-search-input');
+      var searchForm = document.getElementById('directory-search-form');
+      var filterChips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.student-card'));
+      var grid = document.getElementById('student-grid');
+      var emptyState = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var counterShown = document.getElementById('counter-shown');
+      var counterPortfolios = document.getElementById('counter-portfolios');
+
+      var activeFilter = 'all';
+
+      function applyFilters() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var visibleCount = 0;
+        var portfolioCount = 0;
+
+        cards.forEach(function (card) {
+          var name = (card.getAttribute('data-name') || '').toLowerCase();
+          var group = card.getAttribute('data-group') || '';
+          var hasPortfolio = card.getAttribute('data-portfolio') === 'true';
+
+          var matchesGroup = activeFilter === 'all' || group === activeFilter;
+          var matchesSearch = !query || name.indexOf(query) !== -1;
+          var isVisible = matchesGroup && matchesSearch;
+
+          card.hidden = !isVisible;
+          if (isVisible) {
+            visibleCount += 1;
+            if (hasPortfolio) {
+              portfolioCount += 1;
+            }
+          }
+        });
+
+        counterShown.textContent = visibleCount + ' Shown';
+        counterPortfolios.textContent = portfolioCount + (portfolioCount === 1 ? ' Portfolio' : ' Portfolios');
+
+        grid.hidden = visibleCount === 0;
+        emptyState.hidden = visibleCount !== 0;
+      }
+
+      function setFilter(nextFilter) {
+        activeFilter = nextFilter;
+        filterChips.forEach(function (chip) {
+          var isSelected = chip.getAttribute('data-filter') === activeFilter;
+          chip.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          if (isSelected) {
+            chip.classList.remove('bg-surface-container', 'text-on-surface-variant', 'border-outline-variant');
+            chip.classList.add('bg-primary', 'text-on-primary', 'border-primary');
+          } else {
+            chip.classList.remove('bg-primary', 'text-on-primary', 'border-primary');
+            chip.classList.add('bg-surface-container', 'text-on-surface-variant', 'border-outline-variant');
+          }
+        });
+        applyFilters();
+      }
+
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFilters();
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          setFilter(chip.getAttribute('data-filter'));
+        });
+      });
+
+      resetBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        setFilter('all');
+      });
+    })();
+  </script>
+
+
+</body></html>
